@@ -1,0 +1,16 @@
+## Unauthorized User Enumeration via UserPickerBrowser.jspa
+
+Category: [Information Disclosure]
+
+`{URL}secure/popups/UserPickerBrowser.jspa`
+
+**Browse Users**
+
+Upon discovering an instance of Jira, one of the first things I like to do is check for anonymous access to the user picker functionality located at `/secure/popups/UserPickerBrowser.jspa`
+
+
+**The Issue**
+
+By default, it’s only accessible to authenticated users. This function is used to search for a user and assign them tasks. It is a complete list of every user’s username and email address. There are three standard user groups in Jira: Administrators, Jira Users, and Anyone. For one reason or another, an administrator may grant the ‘Anyone’ group access to this functionality. This grants anyone access to the function – even anonymous users.
+
+ref: [https://www.netspi.com/blog/technical-blog/web-application-pentesting/jira-information-gathering/](https://www.netspi.com/blog/technical-blog/web-application-pentesting/jira-information-gathering/)
