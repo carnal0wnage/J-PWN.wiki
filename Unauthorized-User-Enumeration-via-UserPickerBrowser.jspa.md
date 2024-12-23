@@ -1,6 +1,6 @@
-## Unauthorized User Enumeration via UserPickerBrowser.jspa
+# Unauthorized User Enumeration via UserPickerBrowser.jspa
 
-Category: [Information Disclosure]
+Category: [Info Disclosure]
 
 `{URL}secure/popups/UserPickerBrowser.jspa`
 
