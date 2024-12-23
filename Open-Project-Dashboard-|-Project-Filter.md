@@ -6,12 +6,13 @@ Project Dashboard
 
 `/secure/ConfigurePortalPages!default.jspa?view=popular`
 
-
+![Open Project Dashboard](https://github.com/carnal0wnage/J-PWN/blob/main/img/open_project_dashboard.png)
 
 Project Filters
 
 `/secure/ManageFilters.jspa?filterView=search&Search=Search&filterView=search&sortColumn=favcount&sortAscending=false`
 
+![Open Project Filter](https://github.com/carnal0wnage/J-PWN/blob/main/img/open_project_filter.png)
 
 ***
 
