@@ -2,6 +2,8 @@
 
 Category: [Info Disclosure]
 
+[CG] You will have to manually review these for interesting content
+
 ```
 + Open Project Dashboard Found [Manually Inspect] 
   URL: https://jira/secure/ConfigurePortalPages!default.jspa?view=popular
