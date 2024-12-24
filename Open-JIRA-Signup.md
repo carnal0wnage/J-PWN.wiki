@@ -15,9 +15,12 @@ INFO: IN DEVELOPMENT - Open JIRA Signup
   Note: Exploitation requires manual steps.
 ```
 
-Open Signup Page
+**Open Signup Page**
+![Open Signup](https://github.com/carnal0wnage/J-PWN/blob/main/img/open-signup.png)
 
-Something else
+**Something else**
+![](https://github.com/carnal0wnage/J-PWN/blob/main/img/open-signup-postlogin.png)
 
-Browsing all user after login
+**Browsing all user after login**
+![post exploit](https://github.com/carnal0wnage/J-PWN/blob/main/img/open-signup-postexploit.png)
 
