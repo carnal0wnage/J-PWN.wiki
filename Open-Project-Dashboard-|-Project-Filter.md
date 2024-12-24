@@ -2,11 +2,21 @@
 
 Category: [Info Disclosure]
 
+```
++ Open Project Dashboard Found [Manually Inspect] 
+  URL: https://jira/secure/ConfigurePortalPages!default.jspa?view=popular
+
+
++ Open Project Dashboard Filter [Manually Inspect] 
+  URL: https://jira/secure/ManageFilters.jspa?filterView=search&Search=Search&filterView=search&sortColumn=favcount&sortAscending=false
+```
+
 Project Dashboard
 
 `/secure/ConfigurePortalPages!default.jspa?view=popular`
 
 ![Open Project Dashboard](https://github.com/carnal0wnage/J-PWN/blob/main/img/open_project_dashboard.png)
+![Open Project Dashboard](https://github.com/carnal0wnage/J-PWN/blob/main/img/open-project-dashboard2.png)
 
 Project Filters
 
