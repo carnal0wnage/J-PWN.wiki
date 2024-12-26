@@ -2,7 +2,7 @@
 
 Category: [Info Disclosure]
 
-[CG] you have to manually check these for anything interesting 
+[CG] you have to manually check these for anything interesting; I found very few that allowed unauthenticated viewing.
 
 ```
 + Unauthenticated Access to JIRA Project Categories Detected
