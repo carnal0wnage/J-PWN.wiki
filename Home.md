@@ -10,6 +10,8 @@
 
 LINKZ
 
+- [Unauthorized-User-Enumeration-via-UserPickerBrowser.jspa](https://github.com/carnal0wnage/J-PWN/wiki/Unauthorized-User-Enumeration-via-UserPickerBrowser.jspa)
+
 ### **Initial Access**
 
 LINKZ
