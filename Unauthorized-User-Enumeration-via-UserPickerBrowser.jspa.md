@@ -7,6 +7,8 @@ Category: [Info Disclosure]
 ![UserPicker Vulnerability](https://github.com/carnal0wnage/J-PWN/blob/main/img/UserPickerBrowser-jspa-vuln.png)
 
 
+***
+
 **Browse Users**
 
 Upon discovering an instance of Jira, one of the first things I like to do is check for anonymous access to the user picker functionality located at `/secure/popups/UserPickerBrowser.jspa`
