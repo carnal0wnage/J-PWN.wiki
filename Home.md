@@ -26,4 +26,4 @@
 
 - [CVE-2020-14179](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902020%E2%80%9014179)
 
-- [CVE‐2020‐14181](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902020%E2%80%9014181)
+- [CVE‐2020‐14181 [Username Enumeration]](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902020%E2%80%9014181)
