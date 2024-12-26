@@ -2,6 +2,9 @@
 
 Category: [Info Disclosure]
 
+[CG] when this endpoint is publicly exposed a list of the JIRA users will be visible. You could use this for brute force attacks against the JIRA login page
+
+
 `{URL}secure/popups/UserPickerBrowser.jspa`
 
 ![UserPicker Vulnerability](https://github.com/carnal0wnage/J-PWN/blob/main/img/UserPickerBrowser-jspa-vuln.png)
