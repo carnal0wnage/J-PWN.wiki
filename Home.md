@@ -10,6 +10,10 @@
 
 LINKZ
 
+### **Initial Access**
+
+LINKZ
+
 ### **CVE Checks**
 
 - [CVE-2019-3403](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902019%E2%80%903403)
