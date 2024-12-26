@@ -12,7 +12,7 @@
 
 - [Unauthenticated Access to JIRA Project Categories](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-JIRA-Project-Categories)
 
-- [Unauthenticated Project Dashboard | Project Filter](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-JIRA-Project-Dashboard-%7C-Project-Filter)
+- [Unauthenticated Popular Dashboard | Popular Filter](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-JIRA-Popular-Dashboard-%7C-Project-Filter)
 
 - [Unauthorized-User-Enumeration-via-UserPickerBrowser.jspa](https://github.com/carnal0wnage/J-PWN/wiki/Unauthorized-User-Enumeration-via-UserPickerBrowser.jspa)
 
