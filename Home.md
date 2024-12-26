@@ -8,7 +8,7 @@
 
 ### **Information Disclosure**
 
-LINKZ
+- [Open Project Dashboard | Open Project Filter](https://github.com/carnal0wnage/J-PWN/wiki/Open-Project-Dashboard-%7C-Project-Filter)
 
 - [Unauthorized-User-Enumeration-via-UserPickerBrowser.jspa](https://github.com/carnal0wnage/J-PWN/wiki/Unauthorized-User-Enumeration-via-UserPickerBrowser.jspa)
 
