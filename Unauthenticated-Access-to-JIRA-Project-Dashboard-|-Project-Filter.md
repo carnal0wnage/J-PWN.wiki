@@ -1,4 +1,4 @@
-# Open Project Dashboard | Open Project Filter
+# Unauthenticated Access to JIRA Project Dashboard | Project Filter
 
 Category: [Info Disclosure]
 
