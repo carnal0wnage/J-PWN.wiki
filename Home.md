@@ -14,7 +14,7 @@ LINKZ
 
 ### **Initial Access**
 
-LINKZ
+- [Open JIRA Signup](https://github.com/carnal0wnage/J-PWN/wiki/Open-JIRA-Signup)
 
 ### **CVE Checks**
 
