@@ -4,7 +4,7 @@ Category: [Initial Access]
 
 This check looks for `http://jira/secure/Signup!default.jspa`
 
-If this page is open and you can signup it can give you initial access to the JIRA system. Once in, you can pilfer the various JIRA projects and attempt other exploits/info gathering.
+If this page is open and you can sign up, it can give you initial access to the JIRA system. Once in, you can pilfer the various JIRA projects and attempt other exploits/info gathering.
 
 
 ```
