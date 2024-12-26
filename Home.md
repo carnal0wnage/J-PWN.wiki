@@ -17,3 +17,5 @@ LINKZ
 - [CVE-2019-8449](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902019%E2%80%908449)
 
 - [CVE-2019-11581](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902019%E2%80%9311581)
+
+- [CVE-2020-14179](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902020%E2%80%9014179)
