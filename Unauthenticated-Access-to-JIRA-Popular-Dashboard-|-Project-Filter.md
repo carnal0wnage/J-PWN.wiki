@@ -1,11 +1,11 @@
-# Unauthenticated Access to JIRA Project Dashboard | Project Filter
+# Unauthenticated Access to JIRA Popular Dashboard | Project Filter
 
 Category: [Info Disclosure]
 
 [CG] You will have to manually review these for interesting content
 
 ```
-+ Open Project Dashboard Found [Manually Inspect] 
++ Open Popular Dashboard Found [Manually Inspect] 
   URL: https://jira/secure/ConfigurePortalPages!default.jspa?view=popular
 
 
@@ -13,14 +13,14 @@ Category: [Info Disclosure]
   URL: https://jira/secure/ManageFilters.jspa?filterView=search&Search=Search&filterView=search&sortColumn=favcount&sortAscending=false
 ```
 
-Project Dashboard
+Popular Dashboard
 
 `/secure/ConfigurePortalPages!default.jspa?view=popular`
 
 ![Open Project Dashboard](https://github.com/carnal0wnage/J-PWN/blob/main/img/open_project_dashboard.png)
 ![Open Project Dashboard](https://github.com/carnal0wnage/J-PWN/blob/main/img/open-project-dashboard2.png)
 
-Project Filters
+Popular Filters
 
 `/secure/ManageFilters.jspa?filterView=search&Search=Search&filterView=search&sortColumn=favcount&sortAscending=false`
 
