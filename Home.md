@@ -20,6 +20,8 @@
 
 - [Unauthenticated User Enumeration via UserPickerBrowser.jspa](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-User-Enumeration-via-UserPickerBrowser.jspa)
 
+- [Unauthenticated Access to Installed Gadgets](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-Installed-Gadgets)
+
 ### **Initial Access**
 
 - [Open JIRA Signup](https://github.com/carnal0wnage/J-PWN/wiki/Open-JIRA-Signup)
