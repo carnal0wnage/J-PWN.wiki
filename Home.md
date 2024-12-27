@@ -18,7 +18,7 @@
 
 - [Unauthenticated Popular Dashboard | Popular Filter](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-JIRA-Popular-Dashboard-%7C-Project-Filter)
 
-- [Unauthorized-User-Enumeration-via-UserPickerBrowser.jspa](https://github.com/carnal0wnage/J-PWN/wiki/Unauthorized-User-Enumeration-via-UserPickerBrowser.jspa)
+- [Unauthenticated User Enumeration via UserPickerBrowser.jspa](https://github.com/carnal0wnage/J-PWN/wiki/UnauthenticatedUser-Enumeration-via-UserPickerBrowser.jspa)
 
 ### **Initial Access**
 
