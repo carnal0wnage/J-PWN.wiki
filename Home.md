@@ -43,3 +43,4 @@
 - [CVE-2022-0540](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902022%E2%80%900540) [Potenital RCE]
 
 ### Post Auth CVEs
+* [CVE-2019-14994](https://github.com/carnal0wnage/J-PWN/wiki/Post-Auth-%E2%80%90-CVE%E2%80%902019%E2%80%9014994) [Post Auth Directory Traversal & Info Disclosure]
