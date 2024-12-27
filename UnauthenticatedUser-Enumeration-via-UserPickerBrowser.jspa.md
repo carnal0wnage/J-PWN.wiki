@@ -1,4 +1,4 @@
-# Unauthorized User Enumeration via UserPickerBrowser.jspa
+# Unauthenticated User Enumeration via UserPickerBrowser.jspa
 
 Category: [Info Disclosure]
 
