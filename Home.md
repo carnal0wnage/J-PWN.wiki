@@ -1,6 +1,7 @@
 ## Welcome to the J-PWN wiki!
 
 ### **Running j-pwn**
+![j-pwn help](https://github.com/carnal0wnage/J-PWN/blob/main/img/jpwn-help.png)
 
 
 ### **Basic Info Gathering**
