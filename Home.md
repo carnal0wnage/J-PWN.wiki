@@ -28,6 +28,8 @@ You _might_ catch a break with the login/signup checks
 
 - [Unauthenticated Access to Installed Gadgets](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-Installed-Gadgets)
 
+- [Unauthenticated Issues (With Content)](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Issues-(With-Content))
+
 ### **Initial Access**
 
 - [Open JIRA Signup](https://github.com/carnal0wnage/J-PWN/wiki/Open-JIRA-Signup)
