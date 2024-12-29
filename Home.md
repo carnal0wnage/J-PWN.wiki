@@ -32,6 +32,8 @@
 
 - [CVE-2019-3403](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902019%E2%80%903403) [Info Disclosure]
 
+- [CVE-2019-8442](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902019%E2%80%908442) [Info Disclosure]
+
 - [CVE-2019-8449](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902019%E2%80%908449) [Username Enumeration]
 
 - [CVE-2019-11581](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902019%E2%80%9311581) [Potential RCE]
