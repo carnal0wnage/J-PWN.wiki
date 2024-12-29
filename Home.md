@@ -3,6 +3,12 @@
 ### **Running j-pwn**
 ![j-pwn help](https://github.com/carnal0wnage/J-PWN/blob/main/img/jpwn-help.png)
 
+### **Server vs. Cloud**
+The Unauthenticated checks might yield something via the info disclosure issues but CVEs are most certainly not going to work.
+
+You _might_ catch a break with the login/signup checks
+
+
 
 ### **Basic Info Gathering**
 
