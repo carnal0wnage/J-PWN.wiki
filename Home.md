@@ -40,6 +40,8 @@ You _might_ catch a break with the login/signup checks
 
 - [CVE-2018-20824](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902018%E2%80%9020824) [XSS]
 
+- [CVE-2019-3401](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902019%E2%80%903401) [Info Disclosure]
+
 - [CVE-2019-3402](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902019%E2%80%903402) [XSS]
 
 - [CVE-2019-3403](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902019%E2%80%903403) [Info Disclosure]
