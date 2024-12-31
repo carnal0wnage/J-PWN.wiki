@@ -62,6 +62,8 @@ You _might_ catch a break with the login/signup checks
 
 - [CVE-2020-36289](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902020%E2%80%9036289) [Username Enumeration]
 
+- [CVE-2021-26086](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902021%E2%80%9026086) [Info Disclosure]
+
 - [CVE-2022-0540](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902022%E2%80%900540) [Potenital RCE]
 
 ### Post Auth CVEs [Manual]
