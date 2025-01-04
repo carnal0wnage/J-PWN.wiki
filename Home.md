@@ -37,6 +37,7 @@ You _might_ catch a break with the login/signup checks
 - [Open Service Desk Signup](https://github.com/carnal0wnage/J-PWN/wiki/Open-JIRA-Service-Desk-Signup)
 
 ### **CVE Checks**
+- [CVE-2017-9506](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902017%E2%80%909506) [SSRF]
 
 - [CVE-2018-20824](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902018%E2%80%9020824) [XSS]
 
