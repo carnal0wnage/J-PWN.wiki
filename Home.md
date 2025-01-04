@@ -30,6 +30,8 @@ You _might_ catch a break with the login/signup checks
 
 - [Unauthenticated Issues (With Content)](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Issues-(With-Content))
 
+- [Unauthenticated Access to User Search API](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-User-Search-API)
+
 ### **Initial Access**
 
 - [Open JIRA Signup](https://github.com/carnal0wnage/J-PWN/wiki/Open-JIRA-Signup)
