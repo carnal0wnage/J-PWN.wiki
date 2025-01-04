@@ -17,3 +17,8 @@ INFO: Checking for Unauthenticated Access to User Search API
 - No Unauthenticated Access to User Search Found
 - HTTP Code: 401
 ```
+
+References:
+- [https://developer.atlassian.com/cloud/jira/platform/rest/v2/api-group-user-search/#api-group-user-search](https://developer.atlassian.com/cloud/jira/platform/rest/v2/api-group-user-search/#api-group-user-search)
+
+- [https://stackoverflow.com/questions/26315877/jira-rest-api-get-all-users](https://stackoverflow.com/questions/26315877/jira-rest-api-get-all-users)
