@@ -137,3 +137,23 @@ You _might_ catch a break with the login/signup checks
 
 ### Post Auth CVEs [Manual]
 * [CVE-2019-14994](https://github.com/carnal0wnage/J-PWN/wiki/Post-Auth-%E2%80%90-CVE%E2%80%902019%E2%80%9014994) [Post Auth Directory Traversal & Info Disclosure]
+
+
+## Why J-PWN?
+See Creditz for examples but many of these jira scanners didn't work well. For example:
+* some assumed Jira was always at `/jira/` and gave no way to change it
+* others assumed Jira was always at `/` and gave not way to change it
+* didn't handle SSL errors, so if you hit `https://ipaddress` the tool wouldn't run
+* many of the checks returned false positives
+* most of the checks wouldn't print the data from unauthenticated information disclosure to screen. Found MANY "findings" were 200 with no results but being listed as vulnerable
+
+
+
+### Creditz
+- [https://github.com/anmolksachan/JIRAya](https://github.com/anmolksachan/JIRAya)
+- [https://github.com/netspooky/jLoot](https://github.com/netspooky/jLoot)
+- [https://github.com/0x48piraj/Jiraffe](https://github.com/0x48piraj/Jiraffe)
+- [https://github.com/bcoles/jira_scan](https://github.com/bcoles/jira_scan)
+- [https://github.com/MayankPandey01/Jira-Lens](https://github.com/MayankPandey01/Jira-Lens)
+- Various JIRA nuclei templates
+
