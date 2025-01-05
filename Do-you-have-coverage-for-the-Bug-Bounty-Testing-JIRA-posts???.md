@@ -95,8 +95,14 @@ https://<JIRA>/secure/QueryComponent!Jql.jspa?jql=
 
 ref: https://jira.atlassian.com/browse/JRASERVER-72003
 ```
-- [ ] a
-- [ ] a
+- [ ] Unauthenticated Popular Dashboard
+```
+https://<JIRA>/secure/ConfigurePortalPages!default.jspa?view=popular
+```
+- [ ] CVE-2019-3401 | Unauthenticated Popular Filters 
+```
+https://<JIRA>/secure/ManageFilters.jspa?filterView=search&Search=Search&filterView=search&sortColumn=favcount&sortAscending=false
+```
 - [ ] a
 - [ ] a
 - [ ] a
