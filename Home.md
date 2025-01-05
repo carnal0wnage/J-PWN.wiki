@@ -117,6 +117,8 @@ You _might_ catch a break with the login/signup checks
 
 - [CVE-2019-8449](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902019%E2%80%908449) [Username Enumeration]
 
+- [CVE-2019-8451](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902019%E2%80%908451) [SSRF]
+
 - [CVE-2019-11581](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902019%E2%80%9311581) [Potential RCE]
 
 - [CVE-2020-14178](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902020%E2%80%9014178) [Info Disclosure - Project Enumeration]
