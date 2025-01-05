@@ -1,4 +1,4 @@
-## Welcome to the J-PWN wiki!
+# Welcome to the J-PWN wiki!
 
 ### Installing j-pwn
 ```
@@ -67,7 +67,10 @@ The Unauthenticated checks might yield something via the info disclosure issues 
 
 You _might_ catch a break with the login/signup checks
 
+***
 
+
+## Module Descriptions
 
 ### **Basic Info Gathering**
 
