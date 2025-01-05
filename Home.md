@@ -27,12 +27,20 @@ options:
   --single URL, -s URL  Check if JIRA is running on a single server
   --path PATH, -p PATH  Specify the API path to check (default: /
   --list FILE, -l FILE  Check if JIRA is running on a list of servers
+```
 
-
+**Single run:**
+```
 python3 j-pwn.py --single 5.6.7.8
+```
 
-python3 j-pwn.py --single 1.2.3.4 -p /jira/ (jira path added)
+**Single run with jira path added:**
+```
+python3 j-pwn.py --single 1.2.3.4 -p /jira/
+```
 
+**Run with list of hosts**
+```
 python3 j-pwn.py --list ../jira-hosts.txt
 [INFO] Processing: URL = http://1.2.3.4:8080, Path = /
 [Scanning] : http://1.2.3.4:8080
@@ -45,7 +53,6 @@ Checking: https://5.6.7.8/
 - Initial request failed: HTTP 404
 - Retrying with path: /jira/
 + JIRA is running on (retry): https://5.6.7.8/jira/ 
-
 ```
 
 ### **Server vs. Cloud**
