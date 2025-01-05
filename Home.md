@@ -1,7 +1,26 @@
 ## Welcome to the J-PWN wiki!
 
 ### **Running j-pwn**
-![j-pwn help](https://github.com/carnal0wnage/J-PWN/blob/main/img/jpwn-help.png)
+```
+             ██╗      ██████╗ ██╗    ██╗███╗   ██╗
+             ██║      ██╔══██╗██║    ██║████╗  ██║
+             ██║█████╗██████╔╝██║ █╗ ██║██╔██╗ ██║
+        ██   ██║╚════╝██╔═══╝ ██║███╗██║██║╚██╗██║
+        ╚█████╔╝      ██║     ╚███╔███╔╝██║ ╚████║
+         ╚════╝       ╚═╝      ╚══╝╚══╝ ╚═╝  ╚═══╝
+         ** Hack the Planet ** [carnal0wnage]
+
+
+usage: j-pwn.py [-h] [--single URL] [--path PATH] [--list FILE]
+
+Check if JIRA is running on a server or list of servers
+
+options:
+  -h, --help            show this help message and exit
+  --single URL, -s URL  Check if JIRA is running on a single server
+  --path PATH, -p PATH  Specify the API path to check (default: /
+  --list FILE, -l FILE  Check if JIRA is running on a list of servers
+```
 
 ### **Server vs. Cloud**
 The Unauthenticated checks might yield something via the info disclosure issues but CVEs are most certainly not going to work.
