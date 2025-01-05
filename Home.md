@@ -1,5 +1,12 @@
 ## Welcome to the J-PWN wiki!
 
+### Installing j-pwn
+```
+python3  -m venv j-pwn
+source j-pwn/bin/activate
+pip3 install -r requirements
+```
+
 ### **Running j-pwn**
 ```
              ██╗      ██████╗ ██╗    ██╗███╗   ██╗
@@ -20,6 +27,13 @@ options:
   --single URL, -s URL  Check if JIRA is running on a single server
   --path PATH, -p PATH  Specify the API path to check (default: /
   --list FILE, -l FILE  Check if JIRA is running on a list of servers
+
+
+python3 j-pwn.py --single 5.6.7.8
+
+python3 j-pwn.py --single 1.2.3.4 -p /jira/ (jira path added)
+
+python3 j-pwn.py --list ../jira-hosts.txt
 ```
 
 ### **Server vs. Cloud**
