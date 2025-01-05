@@ -55,6 +55,12 @@ Checking: https://5.6.7.8/
 + JIRA is running on (retry): https://5.6.7.8/jira/ 
 ```
 
+jira_hosts format:
+```
+http://ip:port,
+https://domain:port,jira
+```
+
 ### **Server vs. Cloud**
 The Unauthenticated checks might yield something via the info disclosure issues but CVEs are most certainly not going to work.
 
