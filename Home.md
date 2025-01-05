@@ -55,11 +55,12 @@ Checking: https://5.6.7.8/
 + JIRA is running on (retry): https://5.6.7.8/jira/ 
 ```
 
-jira_hosts format:
+**jira-hosts.txt format:**
 ```
 http://ip:port,
 https://domain:port,jira
 ```
+[Note] The module will automatically attempt to add `/jira/` for you if it cant find jira on `/`. If the path is anything else you need to provide it
 
 ### **Server vs. Cloud**
 The Unauthenticated checks might yield something via the info disclosure issues but CVEs are most certainly not going to work.
