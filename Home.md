@@ -39,9 +39,12 @@ python3 j-pwn.py --list ../jira-hosts.txt
 Checking: http://http://1.2.3.4:8080
 + JIRA is running on: http://1.2.3.4:8080
 ...
-
-
-
+[INFO] Processing: URL = https://5.6.7.8, Path = /
+[Scanning] : https://5.6.7.8
+Checking: https://5.6.7.8/
+- Initial request failed: HTTP 404
+- Retrying with path: /jira/
++ JIRA is running on (retry): https://5.6.7.8/jira/ 
 
 ```
 
