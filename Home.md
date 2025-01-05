@@ -34,6 +34,15 @@ python3 j-pwn.py --single 5.6.7.8
 python3 j-pwn.py --single 1.2.3.4 -p /jira/ (jira path added)
 
 python3 j-pwn.py --list ../jira-hosts.txt
+[INFO] Processing: URL = http://1.2.3.4:8080, Path = /
+[Scanning] : http://1.2.3.4:8080
+Checking: http://http://1.2.3.4:8080
++ JIRA is running on: http://1.2.3.4:8080
+...
+
+
+
+
 ```
 
 ### **Server vs. Cloud**
