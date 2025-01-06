@@ -149,6 +149,7 @@ See Creditz for examples but many of these jira scanners didn't work well. For e
 * many of the checks returned false positives
 * most of the checks wouldn't print the data from unauthenticated information disclosure to screen. Found MANY "findings" were 200 with no results but being listed as vulnerable
 
+* can i just run $othertool like Nuclei? - yeah probably
 
 
 ### Creditz
