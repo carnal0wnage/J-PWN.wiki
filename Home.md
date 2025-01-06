@@ -9,6 +9,9 @@ pip3 install -r requirements
 
 ### **Running j-pwn**
 ```
+python3 j-pwn.py -h                                                                             
+
+
              ██╗      ██████╗ ██╗    ██╗███╗   ██╗
              ██║      ██╔══██╗██║    ██║████╗  ██║
              ██║█████╗██████╔╝██║ █╗ ██║██╔██╗ ██║
@@ -16,17 +19,20 @@ pip3 install -r requirements
         ╚█████╔╝      ██║     ╚███╔███╔╝██║ ╚████║
          ╚════╝       ╚═╝      ╚══╝╚══╝ ╚═╝  ╚═══╝
          ** Hack the Planet ** [carnal0wnage]
-
-
-usage: j-pwn.py [-h] [--single URL] [--path PATH] [--list FILE]
+        
+usage: j-pwn.py [-h] [--single URL] [--path PATH] [--list FILE] [--module MODULE] [--start_id START_ID] [--end_id END_ID]
 
 Check if JIRA is running on a server or list of servers
 
 options:
   -h, --help            show this help message and exit
   --single URL, -s URL  Check if JIRA is running on a single server
-  --path PATH, -p PATH  Specify the API path to check (default: /
+  --path PATH, -p PATH  Specify the API path to check (default: /)
   --list FILE, -l FILE  Check if JIRA is running on a list of servers
+  --module MODULE, -m MODULE
+                        Specify the single module to run (e.g., check_open_jira_signup)
+  --start_id START_ID   Start ID for issue enumeration (default: 10000)
+  --end_id END_ID       End ID for issue enumeration (default: 20000)
 ```
 
 **Single run:**
@@ -37,6 +43,15 @@ python3 j-pwn.py --single 5.6.7.8
 **Single run with jira path added:**
 ```
 python3 j-pwn.py --single 1.2.3.4 -p /jira/
+```
+
+**Single module run**
+```
+python3 j-pwn.py --single http://1.2.3.4:8080 --module check_open_jira_signup
+
+python3 j-pwn.py --single http://1.2.3.4:8080 --module check_cve_2020_14185 --start_id 10001 --end_id 10200
+
+python3 j-pwn.py --single http://1.2.3.4:8080 --module check_cve_2020_14185 --end_id 12222
 ```
 
 **Run with list of hosts**
@@ -137,9 +152,19 @@ You _might_ catch a break with the login/signup checks
 
 - [CVE-2023-26255 | CVE-2023-26256](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902023%E2%80%9026255-%7C-CVE%E2%80%902023%E2%80%9026256) [LFI]
 
+
+### Manual Modules
+These modules need to be run manually due to amount of requests
+
+- [CVE‐2020‐14185 | CVE‐2021‐26069](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902020%E2%80%9014185-%7C-CVE%E2%80%902021%E2%80%9026069) [Info Disclosure | Enumeration]
+
+```
+python3 j-pwn.py --single http://1.2.3.4:8080 --module check_cve_2020_14185 --start_id 10001 --end_id 10200
+python3 j-pwn.py --single http://1.2.3.4:8080 --module check_cve_2020_14185 --end_id 12222
+```
+
 ### Post Auth CVEs [Manual]
 * [CVE-2019-14994](https://github.com/carnal0wnage/J-PWN/wiki/Post-Auth-%E2%80%90-CVE%E2%80%902019%E2%80%9014994) [Post Auth Directory Traversal & Info Disclosure]
-
 
 ## Why J-PWN?
 See Creditz for examples but many of these jira scanners didn't work well. For example:
