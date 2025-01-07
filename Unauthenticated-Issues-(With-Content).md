@@ -37,4 +37,4 @@ Created Date  : 2017-08-31T11:42:14.000+0200
 
 and
 
-`check_cve_2020_14185_hasattachment` to see if you can do more with the attachments
+`check_download_public_attachment` to see if you can do more with the attachments
