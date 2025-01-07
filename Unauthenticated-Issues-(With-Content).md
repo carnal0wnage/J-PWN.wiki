@@ -30,3 +30,11 @@ Reporter      : Robert
 Created Date  : 2017-08-31T11:42:14.000+0200
 --------------------------------------------------
 ```
+
+[CG] is this works you may want to run
+
+`check_cve_2020_14185`
+
+and
+
+`check_cve_2020_14185_hasattachment` to see if you can do more with the attachments
