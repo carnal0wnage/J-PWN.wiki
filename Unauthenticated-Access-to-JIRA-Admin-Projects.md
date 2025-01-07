@@ -24,22 +24,22 @@ INFO: Checking for Unauthenticated Access to JIRA Admin Projects
 200 with Jira + Confluence
 ```
 INFO: Checking for Unauthenticated Access to JIRA Admin Projects
-[Testing URL]: https://221.148.60.75/jira/rest/menu/latest/admin?maxResults=1000
+[Testing URL]: https://JIRASERVER/jira/rest/menu/latest/admin?maxResults=1000
 
 + Unauthenticated Access to JIRA Admin Projects Detected
-  URL: https://221.148.60.75/jira/rest/menu/latest/admin?maxResults=1000
+  URL: https://JIRASERVER/jira/rest/menu/latest/admin?maxResults=1000
 
   Admin Projects Details:
     - Key: admin
-      Link: https://its.iz4tech.com/jira/secure/project/BrowseProjects.jspa?s=view_projects
-      Label: JIRA 관리
+      Link: https://JIRASERVER/jira/secure/project/BrowseProjects.jspa?s=view_projects
+      Label: JIRA
       Tooltip: 
       Local: True
       Self: True
       Application Type: jira
     - Key: admin
-      Link: https://its.iz4tech.com/wiki/admin/console.action
-      Label: Confluence 관리
+      Link: https://JIRASERVER/wiki/admin/console.action
+      Label: Confluence
       Tooltip: 
       Local: False
       Self: False
