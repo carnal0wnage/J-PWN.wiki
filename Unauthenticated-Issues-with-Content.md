@@ -11,7 +11,7 @@ Category: [Info Disclosure]
 Issue ID      : 1921787
 Issue Key     : IAM-339
 Summary       : Cost Center Hierarchy in Okta UD
-Description   : Requesting for CCR3 cost center hierarchy to be added to Okta Universal Directory to allow for appropriate tracking of Division within Qualtrics. These Divisions will then be used to tack billing and usage for departments.
+Description   : Requesting for CCR3 cost center hierarchy ...
 
 Intent:
 
