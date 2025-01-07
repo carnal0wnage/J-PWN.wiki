@@ -169,7 +169,7 @@ python3 j-pwn.py --single http://1.2.3.4:8080 --module check_cve_2020_14185 --en
 ## Why J-PWN?
 See Creditz for examples but many of these jira scanners didn't work well. For example:
 * some assumed Jira was always at `/jira/` and gave no way to change it
-* others assumed Jira was always at `/` and gave not way to change it
+* others assumed Jira was always at `/` and gave no way to change it
 * didn't handle SSL errors, so if you hit `https://ipaddress` the tool wouldn't run
 * many of the checks returned false positives
 * most of the checks wouldn't print the data from unauthenticated information disclosure to screen. Found MANY "findings" were 200 with no results but being listed as vulnerable
