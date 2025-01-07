@@ -35,17 +35,17 @@ options:
   --end_id END_ID       End ID for issue enumeration (default: 20000)
 ```
 
-**Single run:**
+**Single host run:**
 ```
 python3 j-pwn.py --single 5.6.7.8
 ```
 
-**Single run with jira path added:**
+**Single host run with jira path added:**
 ```
 python3 j-pwn.py --single 1.2.3.4 -p /jira/
 ```
 
-**Single module run**
+**Single host  with single module run**
 ```
 python3 j-pwn.py --single http://1.2.3.4:8080 --module check_open_jira_signup
 
