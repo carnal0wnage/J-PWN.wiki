@@ -5,8 +5,19 @@ Category: [Info Disclosure]
 [CG] You will have to manually review these for interesting content
 
 ```
-+ Open Popular Dashboard Found [Manually Inspect] 
-  URL: https://jira/secure/ConfigurePortalPages!default.jspa?view=popular
+INFO: Unauthenticated Popular Dashboard
+[Testing URL]: http://JIRASERVER/secure/ConfigurePortalPages!default.jspa?view=popular
+
++ [Info Disclosure] Unauthenticated Popular Dashboard Found [Manually Inspect] 
+  URL: http://JIRASERVER/secure/ConfigurePortalPages!default.jspa?view=popular
+
+```
+
+```
+INFO: Unauthenticated Popular Dashboard
+[Testing URL]: https://JIRASERVER/jira/secure/ConfigurePortalPages!default.jspa?view=popular
+
+[-] No Unauthenticated Popular Dashboard vulnerability  | No Shared Popular Dashboards found 
 ```
 
 Popular Dashboard
