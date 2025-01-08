@@ -65,7 +65,6 @@ INFO: Checking for Unauthenticated Access to Screens
 
 References:
 
-- [https://developer.atlassian.com/cloud/jira/platform/rest/v2/api-group-screens/#api-rest-api-2-screens-get]
-(https://developer.atlassian.com/cloud/jira/platform/rest/v2/api-group-screens/#api-rest-api-2-screens-get)
+- [https://developer.atlassian.com/cloud/jira/platform/rest/v2/api-group-screens/#api-rest-api-2-screens-get](https://developer.atlassian.com/cloud/jira/platform/rest/v2/api-group-screens/#api-rest-api-2-screens-get)
 
 - [https://support.atlassian.com/jira-cloud-administration/docs/manage-issue-screens/](https://support.atlassian.com/jira-cloud-administration/docs/manage-issue-screens/)
