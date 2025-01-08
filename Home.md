@@ -105,7 +105,7 @@ You _might_ catch a break with the login/signup checks
 
 - [Unauthenticated Access to JIRA Resolutions](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-JIRA-Resolutions)
 
-- [Unauthenticated Popular Dashboard | Popular Filter](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-JIRA-Popular-Dashboard-%7C-Project-Filter)
+- [Unauthenticated Access to JIRA Popular Dashboard](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-JIRA-Popular-Dashboard)
 
 - [Unauthenticated User Enumeration via UserPickerBrowser.jspa](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-User-Enumeration-via-UserPickerBrowser.jspa)
 
