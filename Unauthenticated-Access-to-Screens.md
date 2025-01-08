@@ -62,3 +62,10 @@ INFO: Checking for Unauthenticated Access to Screens
       Name: Jira Service Desk Pending Reason screen - 11
       Description: Screen to specify the pending reason when transitioning to the Pending status
 ```
+
+References:
+
+- [https://developer.atlassian.com/cloud/jira/platform/rest/v2/api-group-screens/#api-rest-api-2-screens-get]
+(https://developer.atlassian.com/cloud/jira/platform/rest/v2/api-group-screens/#api-rest-api-2-screens-get)
+
+- [https://support.atlassian.com/jira-cloud-administration/docs/manage-issue-screens/](https://support.atlassian.com/jira-cloud-administration/docs/manage-issue-screens/)
