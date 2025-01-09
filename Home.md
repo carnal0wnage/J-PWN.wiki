@@ -115,7 +115,13 @@ You _might_ catch a break with the login/signup checks
 
 - [Unauthenticated Issues (With Content)](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Issues-(With-Content))
 
+- Unauthenticated Access to Issue Link Type API
+
 - [Unauthenticated Access to Screens](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-Screens)
+
+- Unauthenticated Access to Greenhopper User Config API
+
+- Unauthenticated Access to Priority API
 
 ### **Initial Access**
 
