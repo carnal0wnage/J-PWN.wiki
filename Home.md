@@ -172,7 +172,7 @@ These modules need to be run manually due to amount of requests
 
 - [Unauthenticated Public Access to Issue Attachments](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Public-Access-to-Issue-Attachments) [Info Disclosure | Enumeration]
 
-- Unauthenticated Projectkey Enumeration & Users Assignable to Projects
+- [Unauthenticated Projectkey Enumeration & Users Assignable to Projects](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Projectkey-Enumeration-&-Users-Assignable-to-Projects) [Info Disclosure | Enumeration]
 
 
 ```
