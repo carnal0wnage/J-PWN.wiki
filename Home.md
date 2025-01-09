@@ -109,13 +109,13 @@ You _might_ catch a break with the login/signup checks
 
 - [Unauthenticated User Enumeration via UserPickerBrowser.jspa](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-User-Enumeration-via-UserPickerBrowser.jspa)
 
+- [Unauthenticated Access to User Search API](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-User-Search-API)
+
 - [Unauthenticated Access to Installed Gadgets](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-Installed-Gadgets)
 
 - [Unauthenticated Issues (With Content)](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Issues-(With-Content))
 
 - [Unauthenticated Access to Screens](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-Screens)
-
-- [Unauthenticated Access to User Search API](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-User-Search-API)
 
 - [Unauthenticated Issues with Content](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Issues-with-Content)
 
