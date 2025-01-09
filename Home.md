@@ -172,7 +172,8 @@ These modules need to be run manually due to amount of requests
 
 - [Unauthenticated Public Access to Issue Attachments](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Public-Access-to-Issue-Attachments) [Info Disclosure | Enumeration]
 
-- Unauthenticated Projectkey Enumeration
+- Unauthenticated Projectkey Enumeration & Users Assignable to Projects
+
 
 ```
 python3 j-pwn.py --single http://1.2.3.4:8080 --module check_cve_2020_14185 --start_id 10001 --end_id 10200
