@@ -1,6 +1,6 @@
 # Projectkey Brute
 
-Category: [Enumeration | Brute Force]
+Category: [Info Disclosure | Enumeration]
 
 [CG] This module attempts to brute force projectkey names against the url: `{url}/rest/api/2/project/{project_key}`
 
