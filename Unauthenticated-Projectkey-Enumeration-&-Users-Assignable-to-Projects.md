@@ -2,10 +2,14 @@
 
 Category: [Info Disclosure | Enumeration]
 
+[CG] This module attempts to brute force projectkey names against the url: `/rest/api/2/user/assignable/multiProjectSearch?projectKeys=$PROJECTKEY`
+
+module name: `check_unauthenticated_projectkey_enumeration`
+
 url:
 `/rest/api/2/user/assignable/multiProjectSearch?projectKeys=$PROJECTKEY`
 
-Examples:
+### Examples:
 
 Brute force projectkey AA-ZZ
 
