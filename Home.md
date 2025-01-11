@@ -35,26 +35,28 @@ options:
   --end_id END_ID       End ID for issue enumeration (default: 20000)
 ```
 
-**Single host run:**
+**Single host run (all checks):**
 ```
 python3 j-pwn.py --single 5.6.7.8
 ```
 
-**Single host run with jira path added:**
+**Single host run (all checks) with `/jira/` path added:**
 ```
 python3 j-pwn.py --single 1.2.3.4 -p /jira/
 ```
 
-**Single host  with single module run**
+**Single host with single module check**
 ```
 python3 j-pwn.py --single http://1.2.3.4:8080 --module check_open_jira_signup
+
+python3 j-pwn.py --single http://1.2.3.4:8888 --module check_unauthenticated_admin_projects -p /jira/
 
 python3 j-pwn.py --single http://1.2.3.4:8080 --module check_cve_2020_14185 --start_id 10001 --end_id 10200
 
 python3 j-pwn.py --single http://1.2.3.4:8080 --module check_cve_2020_14185 --end_id 12222
 ```
 
-**Run with list of hosts**
+**List of hosts (all checks)**
 ```
 python3 j-pwn.py --list ../jira-hosts.txt
 [INFO] Processing: URL = http://1.2.3.4:8080, Path = /
@@ -70,12 +72,53 @@ Checking: https://5.6.7.8/
 + JIRA is running on (retry): https://5.6.7.8/jira/ 
 ```
 
+[Note] If running all checks j-pwn will automatically attempt to add `/jira/` for you if it cant find jira on `/`. If the path is anything else you need to provide it. 
+
+**List of hosts single module check**
+```
+python3 j-pwn.py --list ../jira-hosts2.txt   --module check_unauthenticated_admin_projects
+
+[INFO] Processing: URL = http://JIRASERVER1:8001, Path = /
+
+INFO: Checking for Unauthenticated Access to JIRA Admin Projects
+[Testing URL]: http://JIRASERVER1:8001/rest/menu/latest/admin?maxResults=1000
+
++ Unauthenticated Access to JIRA Admin Projects Detected
+  URL: http://JIRASERVER1:8001/rest/menu/latest/admin?maxResults=1000
+
+  Admin Projects Details:
+    - Key: admin
+      Link: http://192.168.30.31:8001/secure/project/BrowseProjects.jspa?s=view_projects
+      Label: XXXXXX administration
+      Tooltip: 
+      Local: True
+      Self: True
+      Application Type: jira
+
+[INFO] Processing: URL = https://JIRASERVER2/, Path = /jira/
+
+INFO: Checking for Unauthenticated Access to JIRA Admin Projects
+[Testing URL]: https://JIRASERVER2/jira/rest/menu/latest/admin?maxResults=1000
+
++ Unauthenticated Access to JIRA Admin Projects Detected
+  URL: https://JIRASERVER2/jira/rest/menu/latest/admin?maxResults=1000
+
+  Admin Projects Details:
+    - Key: admin
+      Link: https://JIRASERVER2/jira/secure/project/ViewProjects.jspa
+      Label: JIRA administration
+      Tooltip: 
+      Local: True
+      Self: True
+      Application Type: jira
+```
+[Note] List with single module check is a bit less *smart* and you need to add the path to your list
+
 **jira-hosts.txt format:**
 ```
 http://ip:port,
-https://domain:port,jira
+https://domain:port,/jira/
 ```
-[Note] The module will automatically attempt to add `/jira/` for you if it cant find jira on `/`. If the path is anything else you need to provide it
 
 ### **Server vs. Cloud**
 The Unauthenticated checks might yield something via the info disclosure issues but CVEs are most certainly not going to work.
