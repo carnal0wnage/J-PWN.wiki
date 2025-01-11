@@ -217,7 +217,7 @@ These modules need to be run manually due to amount of requests
 
 - [Unauthenticated Projectkey Enumeration & Users Assignable to Projects](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Projectkey-Enumeration-&-Users-Assignable-to-Projects) [Info Disclosure | Enumeration]
 
-- Project Key Brute
+- [Projectkey Brute](https://github.com/carnal0wnage/J-PWN/wiki/Projectkey-Brute) [Info Disclosure | Enumeration]
 
 ```
 python3 j-pwn.py --single http://1.2.3.4:8080 --module check_cve_2020_14185 --start_id 10001 --end_id 10200
