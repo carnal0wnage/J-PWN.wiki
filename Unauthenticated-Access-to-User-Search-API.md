@@ -2,7 +2,9 @@
 
 Category: Information Disclosure
 
-`/rest/api/2/user/search?username=.&maxResults=1000`
+module name: `check_unauthenticated_user_search`
+
+url: `/rest/api/2/user/search?username=.&maxResults=1000`
 
 ```
 INFO: Checking for Unauthenticated Access to User Search API
