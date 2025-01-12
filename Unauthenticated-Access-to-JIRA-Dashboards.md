@@ -2,6 +2,10 @@
 
 Category: [Info Disclosure]
 
+module name: `check_unauthenticated_dashboard_access`
+
+url: `rest/api/2/dashboard?maxResults=100`
+
 [CG] you'll have to manually/programmatically review these for interesting info
 
 ```
