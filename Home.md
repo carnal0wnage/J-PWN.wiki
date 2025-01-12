@@ -112,7 +112,6 @@ INFO: Checking for Unauthenticated Access to JIRA Admin Projects
       Self: True
       Application Type: jira
 ```
-[Note] List with single module check is a bit less *smart* and you need to add the path to your list
 
 **jira-hosts.txt format:**
 ```
@@ -121,7 +120,7 @@ https://domain:port,/jira/
 ```
 
 ### **Server vs. Cloud**
-The Unauthenticated checks might yield something via the info disclosure issues but CVEs are most certainly not going to work.
+The unauthenticated checks might yield something via the info disclosure issues but CVEs are most certainly not going to work.
 
 You _might_ catch a break with the login/signup checks
 
@@ -209,15 +208,18 @@ You _might_ catch a break with the login/signup checks
 
 
 ### Manual Modules
-These modules need to be run manually due to amount of requests
+These modules need to be run manually due to the amount of requests. There is less *smart* checking the urls need to be correct
 
 - [CVE‐2020‐14185 | CVE‐2021‐26069](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902020%E2%80%9014185-%7C-CVE%E2%80%902021%E2%80%9026069) [Info Disclosure | Enumeration]
 
 - [Unauthenticated Public Access to Issue Attachments](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Public-Access-to-Issue-Attachments) [Info Disclosure | Enumeration]
 
+**ProjectKey Enumeration | Brute Force**
 - [Unauthenticated Projectkey Enumeration & Users Assignable to Projects](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Projectkey-Enumeration-&-Users-Assignable-to-Projects) [Info Disclosure | Enumeration]
 
 - [Projectkey Brute](https://github.com/carnal0wnage/J-PWN/wiki/Projectkey-Brute) [Info Disclosure | Enumeration]
+
+- [CVE-2020-14178 Brute](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902020%E2%80%9014178-Brute) [Info Disclosure | Enumeration]
 
 ```
 python3 j-pwn.py --single http://1.2.3.4:8080 --module check_cve_2020_14185 --start_id 10001 --end_id 10200
