@@ -2,6 +2,10 @@
 
 Category: [Info Disclosure]
 
+module name: `check_unauthenticated_resolutions`
+
+url: `/rest/api/2/resolution`
+
 [CG] Most sites will give you this data but I've yet to find anything interesting in any of these. YMMV
 
 200 with content
