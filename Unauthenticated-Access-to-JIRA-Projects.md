@@ -2,6 +2,10 @@
 
 Category: [Info Disclosure]
 
+module name: `check_unauthenticated_projects`
+
+url: `/rest/api/2/project?maxResults=100`
+
 200 but no shared projects
 ```
 INFO: Checking for Unauthenticated Access to JIRA Projects
