@@ -2,7 +2,11 @@
 
 Category: [INFO DISCLOSURE]
 
-[CG] every jira will let you hit this endpoint but most dont have any info, so this check makes sure the total results are greater than 0 before calling it a success
+module name: `check_unauthenticated_issues`
+
+url: `/rest/api/2/search?jql=ORDER%20BY%20Created&maxResults=2`
+
+[CG] every Jira will let you hit this endpoint but most don't have any info, so this check makes sure the total results are greater than 0 before calling it a success
 
 ```
 INFO: Checking for Unauthenticated Issues with Content
