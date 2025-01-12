@@ -2,6 +2,10 @@
 
 Category: [Info Disclosure]
 
+module name: `check_unauthenticated_installed_gadgets`
+
+url: `https://jiraserver/rest/config/1.0/directory`
+
 ```
 + Unauthenticated Installed Gadgets [Manually Inspect] 
   URL: https://jiraserver/rest/config/1.0/directory
