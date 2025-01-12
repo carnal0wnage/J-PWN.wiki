@@ -2,6 +2,10 @@ Unauthenticated Access to Screens
 
 Category: [Info Disclosure]
 
+module name: `check_unauthenticated_screens`
+
+url: `/rest/api/2/screens`
+
 ```
 INFO: Checking for Unauthenticated Access to Screens
 [Testing URL]: http://JIRASERVER/rest/api/2/screens
