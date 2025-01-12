@@ -2,11 +2,11 @@
 
 Category: [Info Disclosure]
 
-[CG] when this endpoint is publicly exposed a list of the JIRA users will be visible. You could use this for brute force attacks against the JIRA login page
-
 module name: `check_unauthenticated_user_enumeration`
 
 url: `/secure/popups/UserPickerBrowser.jspa`
+
+[CG] when this endpoint is publicly exposed a list of the JIRA users will be visible. You could use this for brute force attacks against the JIRA login page
 
 ![UserPicker Vulnerability](https://github.com/carnal0wnage/J-PWN/blob/main/img/UserPickerBrowser-jspa-vuln.png)
 
