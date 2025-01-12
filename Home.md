@@ -137,6 +137,8 @@ You _might_ catch a break with the login/signup checks
 
 ### **Information Disclosure**
 
+- [Check Permissions as Anonymous User](https://github.com/carnal0wnage/J-PWN/wiki/Check-Permissions-as-Anonymous-User)
+
 - [Unauthenticated Access to JIRA Dashboards](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-JIRA-Dashboards)
 
 - [Unauthenticated Access to JIRA Project Categories](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Access-to-JIRA-Project-Categories)
