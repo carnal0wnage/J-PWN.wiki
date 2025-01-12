@@ -2,6 +2,10 @@
 
 Category: [Info Disclosure]
 
+module name: `check_unauthenticated_popular_dashboard`
+
+url: `/secure/ConfigurePortalPages!default.jspa?view=popular`
+
 [CG] You will have to manually review these for interesting content
 
 ```
