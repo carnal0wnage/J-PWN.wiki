@@ -4,6 +4,8 @@ Category: [Info Disclosure]
 
 [CG] This module will attempt to identify any publicly accessible attachments to issues by brute forcing issue IDs
 
+module name: `check_download_public_issue_attachment`
+
 ```
 python3 j-pwn.py --single https://JIRASERVER/  --module check_download_public_issue_attachment  --start_id=10000 --end_id=20000
 
