@@ -2,6 +2,8 @@
 
 Category: [Info Disclosure]
 
+module name: NA this runs on the initial check to make sure it's jira
+
 You can hit the rest input and pull the server version `{url}rest/api/2/serverInfo`
 
 ```
