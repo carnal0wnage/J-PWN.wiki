@@ -210,6 +210,7 @@ You _might_ catch a break with the login/signup checks
 ### Manual Modules
 These modules need to be run manually due to the amount of requests. There is less *smart* checking the urls need to be correct
 
+**Issue Enumeration | Brute Force **
 - [CVE‐2020‐14185 | CVE‐2021‐26069](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902020%E2%80%9014185-%7C-CVE%E2%80%902021%E2%80%9026069) [Info Disclosure | Enumeration]
 
 - [Unauthenticated Public Access to Issue Attachments](https://github.com/carnal0wnage/J-PWN/wiki/Unauthenticated-Public-Access-to-Issue-Attachments) [Info Disclosure | Enumeration]
