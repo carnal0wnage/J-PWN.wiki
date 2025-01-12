@@ -230,7 +230,7 @@ python3 j-pwn.py --single http://1.2.3.4:8080 --module check_cve_2020_14185 --en
 ```
 
 ### Post Auth CVEs [Manual]
-* [CVE-2019-14994](https://github.com/carnal0wnage/J-PWN/wiki/Post-Auth-%E2%80%90-CVE%E2%80%902019%E2%80%9014994) [Post Auth Directory Traversal & Info Disclosure]
+* [CVE-2019-14994](https://github.com/carnal0wnage/J-PWN/wiki/Post-Auth-%E2%80%90-CVE%E2%80%902019%E2%80%9014994-%5BManual-%E2%80%90-No-Module%5D) [Post Auth Directory Traversal & Info Disclosure]
 
 ## Why J-PWN?
 See Creditz for examples but many of these jira scanners didn't work well. For example:
