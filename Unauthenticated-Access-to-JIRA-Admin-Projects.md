@@ -2,6 +2,10 @@
 
 Category: [Info Disclosure]
 
+module name: `check_unauthenticated_admin_projects`
+
+url: `/rest/menu/latest/admin?maxResults=1000`
+
 [CG] These can be interesting in that it might show you that a target is also running Confluence or Bamboo or leak other domains/internal sites/
 
 ```
