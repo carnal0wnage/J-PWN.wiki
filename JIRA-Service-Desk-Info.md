@@ -2,6 +2,8 @@
 
 Category [Info Disclosure]
 
+module name: `check_servicedesk_info`
+
 You an hit the rest endpoint and get the JIRA Service Desk version `{url}rest/servicedeskapi/info`
 
 ```
