@@ -1,9 +1,14 @@
 # Open JIRA Service Desk Signup
 
-
 Category: [Initial Access]
 
-This check looks for `http://jira/servicedesk/customer/user/login` and `http://jira/servicedesk/customer/user/signup`
+module name: `check_open_servicedesk_login`
+
+url: `http://jira/servicedesk/customer/user/login` 
+
+module name: `check_open_servicedesk_signup`
+
+url: `http://jira/servicedesk/customer/user/signup`
 
 ```
 INFO: IN DEVELOPMENT - Open Service Desk Login
