@@ -120,7 +120,7 @@ https://domain:port,/jira/
 ```
 
 ### **Server vs. Cloud**
-This tool is primarily to run against Jira Server/DataCenter dont expect much for companyjira.atlassian.net aka cloud.
+This tool is primarily to run against Jira Server/DataCenter dont expect much for `companyjira.atlassian.net` aka cloud.
 
 The unauthenticated checks might yield something via the info disclosure issues but CVEs are most certainly not going to work.
 
