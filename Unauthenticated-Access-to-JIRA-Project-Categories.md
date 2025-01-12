@@ -2,6 +2,10 @@
 
 Category: [Info Disclosure]
 
+module name: `check_unauthenticated_project_categories`
+
+url: `/rest/api/2/projectCategory?maxResults=1000`
+
 [CG] you have to manually check these for anything interesting; I found very few that allowed unauthenticated viewing.
 
 ```
