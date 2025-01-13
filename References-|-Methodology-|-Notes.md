@@ -61,3 +61,6 @@ https://JIRASERVERm/jira/rest/api/2/projectvalidate/key?key=AW
 - [https://github.com/sahadnk72/jecretz](https://github.com/sahadnk72/jecretz)
 
 - [https://github.com/werdhaihai/AtlasReaper](https://github.com/werdhaihai/AtlasReaper)
+
+### CVEs
+- [https://vulners.com/search/vendors/Atlassian/products/Jira/](https://vulners.com/search/vendors/Atlassian/products/Jira/)
