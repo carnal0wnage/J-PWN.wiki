@@ -231,6 +231,8 @@ These modules need to be run manually due to the amount of requests. There is le
 **Username Enumeration | Brute Foce**
 - [CVE-2019-3403 Brute](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902019%E2%80%903403-Brute-Force) [Info Disclosure | Enumeration]
 
+- [CVE-2019-8449 Brute](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902019%E2%80%909449-Brute-Force) [Info Disclosure | Enumeration]
+
 ```
 python3 j-pwn.py --single http://1.2.3.4:8080 --module check_cve_2020_14185 --start_id 10001 --end_id 10200
 python3 j-pwn.py --single http://1.2.3.4:8080 --module check_cve_2020_14185 --end_id 12222
