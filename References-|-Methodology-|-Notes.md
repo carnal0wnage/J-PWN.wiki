@@ -55,3 +55,7 @@ https://JIRASERVER/jira/rest/api/2/projectvalidate/key?key=AZ`
 https://JIRASERVERm/jira/rest/api/2/projectvalidate/key?key=AW
 {"errorMessages":[],"errors":{"projectKey":"Project 'Aldo Wolf' uses this project key."}}
 ```
+
+### Post Auth
+
+- [https://github.com/sahadnk72/jecretz](https://github.com/sahadnk72/jecretz)
