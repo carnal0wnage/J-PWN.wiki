@@ -29,6 +29,14 @@ Currently j-pwn runs the unauthenticated checks then CVE checks
 ### Issues
 `https://JIRASERVER/issues/{issueID}`
 
+`https://JIRASERVER/rest/api/2/issue/{issueID}/?fields=comment`
+
+`https://JIRASERVER/rest/api/2/issue/{issueID}/?fields=attachment`
+
+`https://JIRASERVER/rest/api/2/issue/{issueID}/?fields=assignee`
+
+`https://JIRASERVER/rest/api/2/issue/{issueID}/?fields=watchers`
+
 
 ### Projects
 
