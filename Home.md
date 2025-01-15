@@ -202,6 +202,8 @@ You _might_ catch a break with the login/signup checks
 
 - [CVE-2020-29453](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902020%E2%80%9029453) [Info Disclosure]
 
+- [CVE-2020-36238 | CVE-2021-39118](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902020%E2%80%9036238-%7C-CVE%E2%80%902021%E2%80%9039118) [Username Enumeration]
+
 - [CVE-2020-36286](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902020%E2%80%9036286) [Info Disclosure]
 
 - [CVE-2020-36289](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902020%E2%80%9036289) [Username Enumeration]
