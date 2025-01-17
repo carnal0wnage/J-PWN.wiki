@@ -212,6 +212,8 @@ You _might_ catch a break with the login/signup checks
 
 - [CVE-2022-0540](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902022%E2%80%900540) [Potenital RCE]
 
+- [CVE-2022-39960](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902022%E2%80%9039960) [Info Disclosure]
+
 - [CVE-2023-26255 | CVE-2023-26256](https://github.com/carnal0wnage/J-PWN/wiki/CVE%E2%80%902023%E2%80%9026255-%7C-CVE%E2%80%902023%E2%80%9026256) [LFI]
 
 
